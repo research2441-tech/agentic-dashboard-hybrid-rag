@@ -1,0 +1,11 @@
+quantity,value
+AST-valid first query (grammar-constrained decoder),85 of 87 (97.7%)
+Grammar coverage of BIRD gold SQL,97.7%
+Sandbox status before repair,"success 40, syntax error 39, empty 8"
+Sandbox status after repair,"success 47, syntax error 25, empty 14, runtime anomaly 1"
+Queries repaired to reward +1,7 of 47
+PPO repair pool,50 failing states from 100 BIRD training questions
+PPO iterations,12 (mean step reward between -0.77 and -0.33)
+Routing on Enterprise-Hybrid,"SQL+RAG 14, RAG 13, SQL 13"
+ReAct termination,"T_max guardrail 37, valid plan 3 (mean 4.92 loops)"
+Mean stage latency (s),"Stage 1 12.64, Stage 2 0.01, Stage 3 2.11, Stage 4 6.25, Stage 5 5.36"

@@ -1,0 +1,6 @@
+system,ex_bird_pct,ex_bird_correct,ex_bird_n,ex_enterprise_pct,ex_enterprise_correct,ex_enterprise_n,zec_pct,zec_charts,qid_judge_1_to_5,keyword_grounding_pct,latency_s
+Vanilla Single-Pass LLM,25.0,15,60,29.6,8,27,45.8,24,1.80,65.0,8.1
+RAT-SQL + CodeLlama,28.3,17,60,11.1,3,27,,0,,,5.2
+LangChain Text-to-SQL Agent,5.0,3,60,0.0,0,27,,0,1.60,50.0,14.4
+RAG-Driven NL2SQL Framework,21.7,13,60,29.6,8,27,30.8,26,2.10,72.5,9.2
+Proposed Agentic AI Framework,26.7,16,60,37.0,10,27,100.0,19,2.55,80.0,26.4

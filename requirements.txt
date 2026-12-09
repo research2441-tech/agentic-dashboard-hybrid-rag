@@ -1,0 +1,19 @@
+# tested with Python 3.12 (Google Colab, December 2026)
+torch>=2.4
+transformers>=4.46
+accelerate>=1.0
+peft>=0.13
+bitsandbytes>=0.44
+sentence-transformers>=3.0
+llguidance>=0.6
+faiss-cpu>=1.8
+sqlglot>=25.0
+networkx>=3.2
+altair>=5.4
+vl-convert-python>=1.6
+jsonschema>=4.20
+huggingface_hub>=0.25
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
